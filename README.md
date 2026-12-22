@@ -182,12 +182,33 @@ All 200 EU-funded Erasmus Mundus joint masters in one table. **121 are still ope
 | [Transnational German Studies Erasmus Mundus Joint Master](https://transnationalgermanstudies.eu/en/programme/) | Portugal, Germany, Italy, Luxembourg |  | Page only says the 2026 window is closed; scholarship information "only in summer 2027". Programme is in German |
 | [Waves, Acoustics, Vibrations, Engineering and Sound+](https://master-waves.eu/) | Portugal, France, Norway, Spain |  | No dates yet |
 
-## In the EU catalogue, but not for 2027 (7)
+## In the EU catalogue, but not for 2027 (28)
 
 The official catalogue still lists these. Their own websites say otherwise.
 
 | Programme | 2027 | What the programme says |
 |---|---|---|
+| [Islands and Sustainability](https://islandsmaster.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. No year in the line; the same page is about "the September 2027 intake". A second round until 2027-04-01 runs only if places are left. |
+| [Master of Science (MSc) in Global Environment and Development](https://merged.info/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. No year in the lines; the same page is about "the 2027 student intake". EU/EEA/Swiss citizens: 2027-03-01 (portal opens 2027-01-16). |
+| [International Master in Technology and Management for Circular Economy](https://imatec-mundus.eu/) | No EU scholarship | Page: Erasmus Mundus scholarships "are not expected to be available for the 2027 intake"; tuition fee waivers and self-funded places only. |
+| [Master Degree in Sustainable Design, Construction and Management of the Built Environment](http://www.mbuild.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. All applicants must apply as self-funded. |
+| [Euro-Asian Joint Master Programme in Medical Technology and Healthcare Business](https://master-emmah.eu) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. All scholarships have already been awarded. No year in the date; the line is about the 2027-2029 campaign. |
+| [Joint Master's Degree Programme in Service Design Strategies and Innovations](https://www.sdsi.ma/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. |
+| [Global MINDS European Master in the Psychology of Global Mobility, Inclusion and Diversity in Society](https://global-minds.eu) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. The programme is self-funded from 2027 on. |
+| [Erasmus Mundus Joint Master in Planetary Geosciences](https://geoplanet-impg.eu) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. |
+| [Sustainability in Agriculture, Food Production and Food Technology in the Danube Region - Danube AgriFood Master](http://www.agrifoodmaster.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. |
+| [ChEMoinformaticsplus - Artificial Intelligence in Chemistry](https://masterchemoinfo.u-strasbg.fr/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. |
+| [International Masters in Environmental Technology and Engineering – Consolidation phase](https://www.imete.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. Reduced fee offered. |
+| [Functional Advanced Materials Engineering with Artificial Intelligence for Sustainability](https://www.fame-master.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. Self-funded edition. |
+| [Erasmus Mundus Joint Master in Cybersecurity](https://cyberus.univ-ubs.fr/en/index.html) | No EU scholarship | For 2027 the site lists 5 consortium fee waivers and 15 fee-paying places; no Erasmus Mundus scholarship is offered in that list. |
+| [QUAntum Research Master-level Education Network](http://www.master-quarmen.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. |
+| [Erasmus Mundus Joint Master on “Climate Change and Diversity: Sustainable Territorial Development”](https://ccd-stede.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. 1st call (two consortium scholarships, fee waivers) closes 2027-02-15; 3rd call for EU candidates only closes 2027-05-10. |
+| [Coastal Hazards – Risks, Climate Change Impacts and Adaptation](https://www.coasthazar.eu) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. EU students can apply until 2027-07-01. Opened in November 2026. |
+| [Religious Diversity in a Globalised World](https://www.red-global.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. Full fee waiver: apply by 2027-02-28. |
+| [International Master of Advanced Methods in Particle Physics](https://imapp.eu/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. Date is for a non-EU bachelor degree; for an EU bachelor degree the page gives 2027-12-31. |
+| [Erasmus Mundus Joint Master In Artificial Intelligence](https://emai-master.eu) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. Tuition fee waiver: apply by 2027-02-02. EU self-funded: until 2027-07-06. |
+| [European Master in Building Information Modelling](https://bimaplus.org/) | No EU scholarship | No longer funded as an Erasmus Mundus programme (page: until 2022/2023), so no Erasmus Mundus scholarship; it has its own scholarships. First call, with most of them, closes 2027-01-31. Third call, only for EU citizens or holders of a valid Schengen visa, closes 2027-07-20. |
+| [Education in Museums and Heritage](https://www.gla.ac.uk/postgraduate/erasmusmundus/edumah/) | No EU scholarship | No Erasmus Mundus scholarship for the 2027 intake. UK applicants: 2027-08-24. |
 | [Cartography - Mapping for a sustainable world](https://cartographymaster.eu/) | No EU scholarship | No scholarships at present (self-funded only). Applications open on 1 January every year; the 2026 intake ran 1 January to 31 May 2026. No closing date for 2027 yet. |
 | [International Master in Sustainable Drug Discovery](http://sustainabledrugdiscovery.eu) | No 2027 intake | No 2027 intake: the consortium says it will not organise the 2027-2029 edition and hopes to relaunch in 2028. |
 | [Master in Astrophysics and Space Science](https://www.master-mass.eu/) | No 2027 intake | Page: not accepting applications because of a lack of funding; a new funding application is planned for 2027. |
