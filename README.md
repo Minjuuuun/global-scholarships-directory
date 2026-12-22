@@ -4,6 +4,7 @@ All 200 EU-funded Erasmus Mundus joint masters in one table. **121 are still ope
 
 - **[Filter by deadline, field and country](https://minjuuuun.github.io/global-scholarships-directory/erasmus-mundus/)** and add your shortlist to a calendar
 - **[Apply without IELTS](https://minjuuuun.github.io/global-scholarships-directory/erasmus-mundus/without-ielts/)**: 54 programmes accept a degree taught in English instead of a test, each quoted from its own website
+- **[Acceptance rates](https://minjuuuun.github.io/global-scholarships-directory/erasmus-mundus/acceptance-rates/)**: applicants per place at 24 programmes that publish their numbers
 - **[Download the table (CSV)](https://minjuuuun.github.io/global-scholarships-directory/erasmus-mundus/erasmus-mundus-2027.csv)** with partner organisations and the exact wording of each deadline
 - [DAAD scholarship database offline: what still works](https://minjuuuun.github.io/global-scholarships-directory/daad-offline/)
 
