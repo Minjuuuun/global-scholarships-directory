@@ -1,6 +1,6 @@
 # Erasmus Mundus Joint Masters 2027: deadlines, countries, universities
 
-All 200 EU-funded Erasmus Mundus joint masters in one table. **121 are still open** for courses starting in autumn 2027. Every deadline is the one the programme gives on its own website, read on 22 December 2026, and links to the page it comes from.
+All 200 EU-funded Erasmus Mundus joint masters in one table. **120 are still open** for courses starting in autumn 2027. Every deadline is the one the programme gives on its own website, read on 22 December 2026, and links to the page it comes from.
 
 - **[Filter by deadline, field and country](https://minjuuuun.github.io/global-scholarships-directory/erasmus-mundus/)** and add your shortlist to a calendar
 - **[Apply without IELTS](https://minjuuuun.github.io/global-scholarships-directory/erasmus-mundus/without-ielts/)**: 54 programmes accept a degree taught in English instead of a test, each quoted from its own website
@@ -96,7 +96,6 @@ All 200 EU-funded Erasmus Mundus joint masters in one table. **121 are still ope
 | [5 Feb 2027](https://www.neurodata-master.org/online-application/) | [International Master in Brain and Data Science](https://www.neurodata-master.org/) | Israel, Croatia, Finland, Italy, Netherlands, Portugal | Health & life sciences | yes | Same form and deadline for scholarship and self-funded applicants |
 | [7 Feb 2027](https://master-photonics4security.eu/key-dates/) | [Intelligent Photonics for Security Reliability Sustainability and Safety](https://www.master-photonics4security.eu/) | France, Finland, Lithuania | Physics, chemistry & mathematics |  | Day/month/year |
 | [8 Feb 2027](https://www.dcmaps.eu/apply/) * | [Erasmus Mundus Master of Science in HVDC and Converter-based Power Systems Engineering](https://www.dcmaps.eu/) | Spain, Belgium, Denmark, Sweden | Energy | some countries | The programme marks these dates "TBC" (to be confirmed) |
-| [8 Feb 2027](https://www.haaga-helia.fi/en/apply/applicants) | [Navigating AI Business Transformation in the EU](https://www.haaga-helia.fi/en/master-k/joint-degree-programme-ai-business-transformation-master-business-administration) | Finland, Slovakia, Spain | Economics & business |  | Programme page: the application to the programme includes the application to the scholarship |
 | [9 Feb 2027](https://master-radmep.org/deadlines/) | [Radiation and its Effects on MicroElectronics and Photonics Technologies](https://master-radmep.org/) | France, Belgium, Finland | Engineering & materials |  | Next line on the page: Application deadline "scholarships". No separate self-funded date |
 | [10 Feb 2027](https://issf-master.eu/how-to-apply) | [Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future](https://issf-master.eu/) | France, Belgium, Portugal | Environment, agriculture & food | some countries | One application; every candidate receives a decision on admission and scholarship |
 | [12 Feb 2027](https://multicom-em.eu/admissions-how-to-apply/) | [Data Science of Human Multimodal Communication: European and International Joint Masters Degree](https://multicom-em.eu/) | Spain, Germany, Sweden | Data, AI & computing | some countries | Page: no separate scholarship application, all admitted applicants are automatically considered |
@@ -218,7 +217,7 @@ The official catalogue still lists these. Their own websites say otherwise.
 | [Public Sector Innovation and eGovernance](https://pioneer-master.eu/) | No EU scholarship | The programme no longer gives Erasmus Mundus scholarships. Yearly self-funded dates without a year: 1 March for non-EEA (late files until 30 June), 1 June for EEA (until 31 August). |
 | [Sustainable Biomass and Bioproducts Engineering](https://emjm-sbbe.eu) | No EU scholarship | Planned to open in January 2027, no dates yet. Erasmus Mundus scholarships ended with the 2025/26 intake; a Polish (NAWA) grant is offered instead. |
 
-## Scholarship deadline already passed (9)
+## Scholarship deadline already passed (10)
 
 | Closed | Programme | Self-funded until |
 |---|---|---|
@@ -231,6 +230,7 @@ The official catalogue still lists these. Their own websites say otherwise.
 | 1 Dec 2026 | [Transfers-Fluids-Materials Aeronautical Sustainable Applications](https://tfmasa.com/) |  |
 | 15 Nov 2026 | [Hydrogen Systems and Enabling Technologies](https://www.hysetmaster.polito.it/) |  |
 | 21 Sep 2026 | [Research and Innovation in Higher Education](http://www.marihe.eu/) |  |
+| 11 Sep 2026 | [Navigating AI Business Transformation in the EU](https://www.haaga-helia.fi/en/master-k/joint-degree-programme-ai-business-transformation-master-business-administration) |  |
 
 ## How the table is made
 
