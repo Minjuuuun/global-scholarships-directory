@@ -238,4 +238,4 @@ Programme list: [Erasmus Mundus catalogue](https://www.eacea.ec.europa.eu/schola
 
 The CSV also has the year each programme won its EU grant. A grant pays for at least four intakes, so older ones may have few scholarships left.
 
-The [scholarship tool on Apify](https://apify.com/kdata-works/study-abroad-scholarships-daad-erasmus-mundus) returns the full records, filtered by keyword, country and funding year. This is an independent project, not run by the EU or DAAD.
+Free to use and reuse. This is an independent project, not run by the EU or DAAD.
